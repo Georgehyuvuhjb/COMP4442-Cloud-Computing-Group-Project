@@ -8,7 +8,7 @@
 A full-stack, cloud-ready web application and data pipeline designed for monitoring Citi Bike station status in real-time and visualizing large-scale historical ride analytics.
 
 ## Project Demonstration
-**[👉 Click here to watch the Video Demo on YouTube](https://youtu.be/dMqcsPiqp7Y)**
+# **[👉 Click here to watch the Video Demo on YouTube](https://youtu.be/dMqcsPiqp7Y)**
 
 [![Citi Bike Dashboard Demo](https://img.youtube.com/vi/dMqcsPiqp7Y/maxresdefault.jpg)](https://youtu.be/dMqcsPiqp7Y)
 
