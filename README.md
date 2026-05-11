@@ -5,8 +5,6 @@
 ![PySpark](https://img.shields.io/badge/PySpark-Data%20Processing-E25A1C.svg?logo=apachespark&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-RDS%20%7C%20S3%20%7C%20EB-232F3E.svg?logo=amazon-aws&logoColor=white)
 
-A full-stack, cloud-ready web application and data pipeline designed for monitoring Citi Bike station status in real-time and visualizing large-scale historical ride analytics.
-
 ## Project Demonstration
 # **[👉 Click here to watch the Video Demo on YouTube](https://youtu.be/dMqcsPiqp7Y)**
 
