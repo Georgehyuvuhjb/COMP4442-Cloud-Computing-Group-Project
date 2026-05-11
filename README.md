@@ -1,5 +1,19 @@
 # Citi Bike Dashboard
 
+![Python](https://img.shields.io/badge/Python-3.9+-blue.svg?logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-Web%20Framework-000000.svg?logo=flask&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-Data%20Processing-E25A1C.svg?logo=apachespark&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-RDS%20%7C%20S3%20%7C%20EB-232F3E.svg?logo=amazon-aws&logoColor=white)
+
+A full-stack, cloud-ready web application and data pipeline designed for monitoring Citi Bike station status in real-time and visualizing large-scale historical ride analytics.
+
+## Project Demonstration
+**[👉 Click here to watch the Video Demo on YouTube](https://youtu.be/dMqcsPiqp7Y)**
+
+[![Citi Bike Dashboard Demo](https://img.youtube.com/vi/dMqcsPiqp7Y/maxresdefault.jpg)](https://youtu.be/dMqcsPiqp7Y)
+
+## Architecture Diagram
+
 A Flask-based web application for monitoring Citi Bike station status in real-time and visualizing historical ride analytics.
 
 ![Architecture Diagram](files/citibike-dashboard-architecture.png)
